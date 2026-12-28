@@ -1,0 +1,65 @@
+{
+  "manifest_version": "1.0",
+  "slug": "smart-account-session-key-usage-windows",
+  "title": "Synthetic Smart Account Session Key Usage Windows Dataset",
+  "dataset_version": "1.0.0",
+  "generated_date": "2026-12-28",
+  "supersedes": null,
+  "data_kind": "simulated",
+  "synthetic": true,
+  "generator": {
+    "script": "../generate.py",
+    "seed": 202612283,
+    "formulas": "README.md (Generator section)",
+    "reproducible": true
+  },
+  "rows": {
+    "full": 2000,
+    "sample": 25
+  },
+  "schema": [
+    "id",
+    "account_type",
+    "permission_scope",
+    "session_duration_hours",
+    "tx_count",
+    "avg_tx_value_usd",
+    "total_value_usd",
+    "gas_sponsored_share_pct",
+    "expired_unused",
+    "synthetic"
+  ],
+  "exclusions": [
+    "no real accounts, wallets, or users",
+    "no personal data",
+    "no observed market data \u2014 all values modeled"
+  ],
+  "files": [
+    {
+      "path": "smart-account-session-key-usage-windows.csv",
+      "sha256": "e1710846450b6d448502aa6de1ee58bca7752fccb6b07c5e54c6a2bed3d32d06",
+      "bytes": 125653
+    },
+    {
+      "path": "smart-account-session-key-usage-windows.json",
+      "sha256": "2cc2d736c6f579684a0111e9ae527832d2f5335a51af88d785a657356eaeabdd",
+      "bytes": 557508
+    },
+    {
+      "path": "sample/smart-account-session-key-usage-windows-sample.csv",
+      "sha256": "1d4c20dbe5d3e4daee7d7d00bbe05691bdf5e1ddab17e08d456ddd249a70cb05",
+      "bytes": 1694
+    },
+    {
+      "path": "sample/smart-account-session-key-usage-windows-sample.json",
+      "sha256": "332fca79f3da00f336f512d5dc115f5d9cfa4648955995b1ceba998f9fa73ec8",
+      "bytes": 6949
+    },
+    {
+      "path": "README.md",
+      "sha256": "470ccbf2c6ed56ab6aa506676345f33f1b1003883788a3c2d0f9227be0e9aa9e",
+      "bytes": 2278
+    }
+  ],
+  "honesty": "Simulated/modeled data from the seeded generator above; not observations of any real market, wallet, or user."
+}
